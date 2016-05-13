@@ -15,4 +15,4 @@ Keep up to date with development changes and bug alerts by checking the release 
 
 ## Using the Mod
 
-How it works# 
+#How it works
