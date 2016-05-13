@@ -1,7 +1,3 @@
-### Orbital Decay
-
-***
-
 ## Introduction
 
 This plugin is intended to simulate Orbital Decay based on various real life equations and perturbations; for a Stock or Real Solar System Kerbal Space Program Install. 
@@ -18,3 +14,5 @@ Keep up to date with development changes and bug alerts by checking the release 
 ***
 
 ## Using the Mod
+
+How it works# 
