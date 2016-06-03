@@ -79,7 +79,7 @@ These changes are modeled on a planet by planet basis, currently only for Kerbin
 The User Interface is a part of the stock toolbar and can be accessed by clicking on the 'cat' icon. This will bring up the main decay manager window, here you can enable station keeping, view the fuel status of a vessel and view the current total decay rate (a more detailed decay rate breakdown is also available as shown below) and an estimated time until decay/time until resource depletion.
 
 
-![](http://imgur.com/a/LqD9Y)
+![The UI ](http://imgur.com/a/LqD9Y)
 
 ### Station Keeping 
 
