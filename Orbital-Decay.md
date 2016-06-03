@@ -51,3 +51,24 @@ Where;
 * **P2** = **P** - **dP/dt**
 
 * **da/dt** = **a** - ( ( ( ( **P2** / 2π ) ^ 2) x **gp** ) ^ ( 1 / 3 ) )
+
+The mod is programmed to use the time base of 1 second for differential functions giving a small fraction of a meter change per second on average, however a heavy and large orbital structure in a very low orbit could have a decay rate of up to 30m/s. 
+
+### Radiation Drag
+
+Every object in the Solar System experiences some form of drag due to the Poynting-Robertson effect; a small force is exerted on small objects due to thermal radiation and the energy transfer from photons, this normally results in a Semi Major axis change in the region of 4 * 10 ^ - 24 m/s. Thus decay rates from this can be as lower than 1mm per year. 
+
+Since the effect is minute, the equations have been excluded here, however assume an average change across the inner solar system of ^-24 to ^-17 m/s. The outer planets will have much lower effect, of course this is the assumption of an Earth scale solar system, in Stock KSP the actual decay rate may be much higher (^-10 m/s).
+
+### Yarkovsky Effect
+
+Similar to the Poynting-Robertson effect, the Yarkovsky effect mainly perturbs heliocentric orbits due to variations in thermal conduction on a spinning object, for example a spinning asteroid may have more photon impacts upon one surface than another due to the obliquity of its spin axis, this causes a small (^-32 m/s) change in orbital semi major axis due to energy losses from photon momentum exchanges. 
+
+This effect is one of the hardest to model in KSP since vessel objects on rails do not spin, similarly rotation axes are only calculated for an active vessel and albedo and other characteristics of satellites cannot be directly calculated since the composition and thermal properties of the object are not known. For the moment this is limited to estimations and approximations using real world analogues. Hopefully compatibility with Persistent Rotation can be established and a more accurate model can be obtained. 
+
+### Gravitational Perturbation 
+
+This perturbation is based on Mass concentrations on a planetary surface, on every body in the solar system, mass is never evenly distributed across the near spherical surfaces, for example, on the moon Mass concentrations (Mascons) cause orbits to bend and alter as the acceleration experienced by a satellite varies; causing changes in Inclination, Eccentricity, Semi Major Axis and position nodes. The effects can vary in magnitude and can be devastating for low orbiting vessels, Mascons are the main cause of satellite decay around non atmospheric bodies. The later Apollo missions released a multitude of small satellites to study the effect in greater detail across the 1970's.
+
+These changes are modeled on a planet by planet basis, currently only for Kerbin, Mun, Earth and Moon. The equations are quite complex and cannot be correctly described in this wiki however this Nasa Technical Report described the full effect and calculations can be derived from this. 
+
