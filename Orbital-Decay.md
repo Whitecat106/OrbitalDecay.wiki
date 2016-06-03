@@ -72,3 +72,24 @@ This perturbation is based on Mass concentrations on a planetary surface, on eve
 
 These changes are modeled on a planet by planet basis, currently only for Kerbin, Mun, Earth and Moon. The equations are quite complex and cannot be correctly described in this wiki however this Nasa Technical Report described the full effect and calculations can be derived from this. 
 
+## Playing with Orbital Decay
+
+### The UI 
+
+The User Interface is a part of the stock toolbar and can be accessed by clicking on the 'cat' icon. This will bring up the main decay manager window, here you can enable station keeping, view the fuel status of a vessel and view the current total decay rate (a more detailed decay rate breakdown is also available as shown below) and an estimated time until decay/time until resource depletion.
+
+
+
+
+### Station Keeping 
+
+Every controllable vessel has the ability to station keep, if the vessel has an ignited engine or RCS block and enough fuel. Once activated the fuel will drain based on the current decay rate and efficiency of the engines, station keeping will automatically be disabled if the station keeping fuel runs out. A vessel in a low orbit <300km without station keeping can be expected to remain in orbit no longer than 300 days. The station keeping engine and resource can be set with the right click menu on the command module of the vessel in question. 
+
+
+------------> Part right click photo < -----------
+
+### Orbit Positioning
+
+For optimum orbital lifetime a vessel should be beyond 2x the radius of the body it is orbiting, have a high mass and have a low surface area; or have plenty of station keeping fuel! Close orbits around the Sun or a dense atmospheric planet will have the shortest lifespan whereas orbits beyond Jupiter/Jool will likely last in excess of 50000 years. 
+
+
